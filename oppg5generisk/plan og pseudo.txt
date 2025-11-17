@@ -1,0 +1,4 @@
+﻿Første tanken min var å lage en generisk dørklasse som tar inn tall, bare for å se hvordan ting funker.
+Hvis noe annet enn heltall ble spesifisert i typeparameteret, så ville koden heller tatt
+det som et passord eller gjenstand du må vise for å åpne den. 
+Kanskje denne dør-klassen passer bedre til å ta inn nesten hva som helst og låse det med en kode.
