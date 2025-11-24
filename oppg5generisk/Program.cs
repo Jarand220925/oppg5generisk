@@ -12,7 +12,10 @@ class Program
         string[] testStringArray = ["sss", "www", "ddd"];
         Door<int> someDoor = new(code);
         Door<double> someOtherDoor = new(code.Select(num => (double)num).ToArray());
-        Bacon<int> newBacon;
+        Bacon<int,string> newBacon = new();
+        newBacon.LookAtBacon();
+        Console.WriteLine($"");
+        
         someDoor.SetDefaultPassCode();
         someDoor.NewPassCode(someDoor.NumberCode);
         

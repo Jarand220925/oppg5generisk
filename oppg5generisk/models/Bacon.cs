@@ -1,14 +1,23 @@
-﻿namespace oppg5generisk.models;
+﻿using oppg5generisk.interfaces;
 
-public class Bacon<T>
+namespace oppg5generisk.models;
+
+public class Bacon<T,TC> : BaconViewer ,IFry<T>
 {
-    Bacon()
+    public Bacon()
     {
         
     }
 
-    Bacon(T howWellDone)
+    public Bacon(T howWellDone)
     {
+        Console.WriteLine($"Bacon is: {"uu"}");
         
+    }
+
+
+    public override void SmellBacon()
+    {
+        throw new NotImplementedException();
     }
 }
